@@ -7,8 +7,12 @@ let
       crosSrc = fetchFromGitHub {
         owner = "WeirdTreeThing";
         repo = "alsa-ucm-conf-cros";
-        rev = "a4e92135fd49e669b5ce096439289e05e25ae90c";
-        hash = "sha256-3TpzjmWuOn8+eIdj0BUQk2TeAU7BzPBi3FxAmZ3zkN8=";
+        # Before 2 mic config
+        rev = "5d59bdf47cb69669da56cdae92134e6d256593eb";
+        hash = "sha256-AJtLKGdf7OLA4yTcztwIjaKqgfwwsBew18SZ9pDE9wk=";
+        # 2 mic config
+        # rev = "a4e92135fd49e669b5ce096439289e05e25ae90c";
+        # hash = "sha256-3TpzjmWuOn8+eIdj0BUQk2TeAU7BzPBi3FxAmZ3zkN8=";
       };
       postInstall = ''
         cp -R $crosSrc/ucm2/* $out/share/alsa/ucm2
