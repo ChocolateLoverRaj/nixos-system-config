@@ -5,14 +5,15 @@
   services.keyd = {
     enable = true;
     keyboards = {
-      # Logitech USB Keyboard
+      # Logitech K400
       logitech = {
         ids = [
-          "046d:404b:faa63729"
+          "046d:404b"
         ];
         settings = {
           main = {
-            capslock = "leftmeta";
+            escape = "leftmeta";
+            capslock = "esc";
             meta = "leftalt";
           };
           alt = {
@@ -24,9 +25,7 @@
       # Lenovo Legion K510 Mini Pro Gaming Keyboard
       legionK510MiniPro = {
         ids = [
-          "17ef:619a:fabf0917"
-          "17ef:619a:e55db114"
-          "17ef:619a:d770f149"
+          "17ef:619a"
         ];
         settings = {
           main = {
